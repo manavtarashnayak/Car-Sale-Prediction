@@ -223,5 +223,7 @@ __marimo__/
 .streamlit/secrets.toml
 
 # Trained model binaries
+# Keep the final educational project model; ignore any other experimental exports.
 models/*.joblib
+!models/best_model.joblib
 
